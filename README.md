@@ -14,7 +14,7 @@ The books are published by **Alghani Innotech**.
 | Mathematics for ML, built on Gilbert Strang's MIT OpenCourseWare lectures | Linear algebra · Calculus · Matrix methods | [strang-ml-books](https://github.com/Muhammads786/strang-ml-books) | In preparation |
 | Data Foundations | 1. Data & Information Analytics | [data-foundations-books](https://github.com/Muhammads786/data-foundations-books) | In preparation |
 
-The book text is free to read and share under Creative Commons non-commercial licences; the code is MIT-licensed. Each repository's README gives the exact terms.
+The books are free to read. Each repository's README gives the licence terms for its text and code.
 
 #### Elsewhere
 
