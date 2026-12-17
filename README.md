@@ -2,7 +2,7 @@
 
 **Technology leader · Entrepreneur · Technical author and educator**
 
-I’m based in Sydney, Australia, and have spent more than 15 years working in data warehousing, analytics and machine learning across the public and private sectors. My work spans enterprise data architecture, cloud platforms, and hands-on software and data engineering. I help teams turn business requirements into systems they can build, test and operate.
+I’m based in Sydney, Australia, and have spent more than 20 years working in data warehousing, analytics and machine learning across the public and private sectors. My work spans enterprise data architecture, cloud platforms, and hands-on software and data engineering. I help teams turn business requirements into systems they can build, test and operate.
 
 At **Alghani Innotech**, I bring that same approach to technology and publishing: start with a real problem and build something people can use. My public repositories include [DataWrangling](https://github.com/Muhammads786/DataWrangling), with scripts and architecture examples, and [Deep-Learning](https://github.com/Muhammads786/Deep-Learning), with Keras and TensorFlow projects.
 
