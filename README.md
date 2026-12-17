@@ -1,10 +1,12 @@
 ### Muhammad Salah-ud-Din
 
-Data architect with more than fifteen years of experience in data warehousing, analytics and machine learning for the public and private sectors, based in Sydney, Australia.
+**Technology leader · Entrepreneur · Technical author and educator**
 
-I write **free, open books** that teach the mathematics, statistics and data skills behind machine learning and generative AI. Every chapter's code is published here as a runnable notebook: open it in Google Colab, run the cells in order, and you get the numbers and figures printed in the book. Every notebook is re-run automatically on each change.
+I’m based in Sydney, Australia, and have spent more than 15 years working in data warehousing, analytics and machine learning across the public and private sectors. My work spans enterprise data architecture, cloud platforms, and hands-on software and data engineering. I help teams turn business requirements into systems they can build, test and operate.
 
-The books are published by **Alghani Innotech**.
+At **Alghani Innotech**, I bring that same approach to technology and publishing: start with a real problem and build something people can use. My public repositories include [DataWrangling](https://github.com/Muhammads786/DataWrangling), with scripts and architecture examples, and [Deep-Learning](https://github.com/Muhammads786/Deep-Learning), with Keras and TensorFlow projects.
+
+I write to help students, career switchers, and working professionals put maths, statistics, and data skills into practice. The repositories below are the starting point for the code and learning materials available on GitHub. Check each repository for what’s available, how to run it, and its licence.
 
 #### Book series and their code
 
@@ -21,3 +23,4 @@ The books are free to read. Each repository's README gives the licence terms for
 - ORCID: [0009-0001-6517-1463](https://orcid.org/0009-0001-6517-1463)
 - LinkedIn: [muhammadsalah1](https://www.linkedin.com/in/muhammadsalah1/)
 - Feedback on the books: pucitgurru2006@gmail.com
+
