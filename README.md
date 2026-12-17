@@ -1,26 +1,40 @@
 ### Muhammad Salah-ud-Din
 
-**Technology leader · Entrepreneur · Technical author and educator**
+**Technology Leader · Entrepreneur · Innovator · Technical Author & Educator**
 
-I’m based in Sydney, Australia, and have spent more than 20 years working in data warehousing, analytics and machine learning across the public and private sectors. My work spans enterprise data architecture, cloud platforms, and hands-on software and data engineering. I help teams turn business requirements into systems they can build, test and operate.
+I'm a Sydney-based technology leader, entrepreneur and technical author with more than 20 years of experience across enterprise data and analytics, software engineering, cloud platforms and digital transformation in the Australian public and private sectors.
 
-At **Alghani Innotech**, I bring that same approach to technology and publishing: start with a real problem and build something people can use. My public repositories include [DataWrangling](https://github.com/Muhammads786/DataWrangling), with scripts and architecture examples, and [Deep-Learning](https://github.com/Muhammads786/Deep-Learning), with Keras and TensorFlow projects.
+My work connects technology strategy with hands-on delivery: understanding business challenges, designing enterprise architectures, engineering practical solutions, and helping teams build, test and operate them. My background spans enterprise data platforms, business intelligence, large-scale migrations, governance, machine learning, systems integration and engineering leadership.
 
-I write to help students, career switchers, and working professionals put maths, statistics, and data skills into practice. The repositories below are the starting point for the code and learning materials available on GitHub. Check each repository for what’s available, how to run it, and its licence.
+At **Alghani Innotech**, I bring together entrepreneurial thinking, technology innovation, product engineering and technical education. My focus is on turning ideas into useful, maintainable solutions—without limiting that work to a single role, technology or industry.
 
-#### Book series and their code
+#### Areas of expertise
 
-| Series | Books | Code | Status |
+- **Enterprise technology & architecture:** Solution design, modernisation, systems integration, technical leadership and transformation.
+- **Data & analytics:** Data engineering, warehousing, analytics, BI, data migration, governance, data quality and predictive modelling.
+- **AI & machine learning:** Applied machine learning, deep learning, generative AI and intelligent automation.
+- **Cloud & software engineering:** Azure, AWS, GCP, Python, SQL, APIs, DevOps and practical engineering.
+- **Product innovation & education:** Technical products, entrepreneurial ventures, practical learning resources and authorship.
+
+#### Public engineering work
+
+- [DataWrangling](https://github.com/Muhammads786/DataWrangling) — scripts and architecture examples.
+- [Deep-Learning](https://github.com/Muhammads786/Deep-Learning) — Keras and TensorFlow projects.
+
+I create code and learning resources to help students, career changers and working professionals connect technical concepts with real engineering practice. See each repository for available materials, usage instructions and licence terms.
+
+#### Technical publications & learning resources
+
+| Series | Books / subjects | Code | Status |
 |---|---|---|---|
-| Practical Mathematics and Statistics for ML & Generative AI | 1. Practical Mathematics for Machine Learning<br>2. Practical Statistics for Machine Learning<br>3. Deep learning and generative AI | [practical-math-ml-books](https://github.com/Muhammads786/practical-math-ml-books) | In preparation |
+| Practical Mathematics and Statistics for ML & Generative AI | 1. Practical Mathematics for Machine Learning<br>2. Practical Statistics for Machine Learning<br>3. Deep Learning and Generative AI | [practical-math-ml-books](https://github.com/Muhammads786/practical-math-ml-books) | In preparation |
 | Mathematics for ML, built on Gilbert Strang's MIT OpenCourseWare lectures | Linear algebra · Calculus · Matrix methods | [strang-ml-books](https://github.com/Muhammads786/strang-ml-books) | In preparation |
 | Data Foundations | 1. Data & Information Analytics | [data-foundations-books](https://github.com/Muhammads786/data-foundations-books) | In preparation |
 
-The books are free to read. Each repository's README gives the licence terms for its text and code.
+The linked repositories provide available reading materials and companion code. Check each repository's README for current availability and licence terms.
 
 #### Elsewhere
 
-- ORCID: [0009-0001-6517-1463](https://orcid.org/0009-0001-6517-1463)
-- LinkedIn: [muhammadsalah1](https://www.linkedin.com/in/muhammadsalah1/)
-- Feedback on the books: pucitgurru2006@gmail.com
-
+- **ORCID:** [0009-0001-6517-1463](https://orcid.org/0009-0001-6517-1463)
+- **LinkedIn:** [muhammadsalah1](https://www.linkedin.com/in/muhammadsalah1/)
+- **Book feedback:** pucitgurru2006@gmail.com
